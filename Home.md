@@ -17,9 +17,9 @@
 | **`D`** | Move Right |
 | **`E`** | Move Up (2)|
 | **`Q`** | Move Down (2)|
-| **`Ctrl + =`** | Increase Move Speed |
+| **`Ctrl + +`** | Increase Move Speed |
 | **`Ctrl + -`** | Decrease Move Speed |
-| **`Ctrl + Shift + =`** | Increase Zoom Speed |
+| **`Ctrl + Shift + +`** | Increase Zoom Speed |
 | **`Ctrl + Shift + -`** | Decrease Zoom Speed |
 | **`F`** | Focus Camera on Selection |
 | **`H`** | Go to Home |
