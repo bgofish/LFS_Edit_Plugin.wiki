@@ -68,9 +68,14 @@
 | **BRUSH** |  |
 | **`B`** | Cycle Brush Mode (1)|
 | **'?'** | Resize Brush  |
+| **'?'** | Resize Brush  |
+| **`Shift + LMB Drag`** | if SAT then increases (?) |
+| **`Ctrl + LMB Drag`** | if SAT then increases (?)|
+| **`Shift + LMB Drag`** | if SEL then selects ADD and you see it |
+| **`Ctrl + LMB Drag`** | if SEL then selects ADD and you don't see it until key release(?)|
+
 | | |
 | **SCENE** |  |
-| | |
 | **Delete** | Delete Node in scene  |
 | | |
 | **CROP BOX** |  |
@@ -83,3 +88,5 @@
 (2) Recommended Add (as per SuperSplat)
 
 (3) Focal length of camera = ~50mm
+
+(?) Need to confirm what its actually doing.
