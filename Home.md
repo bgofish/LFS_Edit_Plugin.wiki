@@ -60,7 +60,6 @@
 | **`LMB Drag`** | Selection: Replace |
 | **`Shift + LMB Drag`** | Selection: Add |
 | **`Ctrl + LMB Drag`** | Selection: Remove |
-| **`ESC`** | Abort selection |
 | **`X`** | Toggle Depth Box |
 | **`Ctrl+Alt+C`** | Toggle Selection Crop Filter |
 | **`Alt Scroll`** | Adjust Depth Box |
