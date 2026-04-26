@@ -73,7 +73,6 @@
 | **`Ctrl + LMB Drag`** | if SAT then increases (?)|
 | **`Shift + LMB Drag`** | if SEL then selects ADD and you see it |
 | **`Ctrl + LMB Drag`** | if SEL then selects ADD and you don't see it until key release(?)|
-
 | | |
 | **SCENE** |  |
 | **Delete** | Delete Node in scene  |
