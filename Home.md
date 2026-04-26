@@ -36,6 +36,7 @@
 | **`M`** | Mask |
 | **`C`** | Pick |
 | **`R`** | Reset |
+| **`G`** | Split View: Image(L) & Sparse Points (R) |
 | **`Esc`** | Close(1) |
 | | |
 | **VIEWER: View Control** |  | 
