@@ -37,13 +37,14 @@
 | **`C`** | Pick |
 | **`R`** | Reset |
 | **`G`** | GT Compare: Split View with Image(L) & Sparse Points (R) OR 3dGS (R) - during Training |
+| **`Shift +V`** | Toggle Split view (each contains selected 3dGS files) |
 | **`Esc`** | Close(1) |
 | | |
 | **VIEWER: View Control** |  | 
 | **`F`** | Focus Camera on 3dGS (shifts splat centroid to Pivot point & zooms extents (3) |
 | **`H`** | Go to Home (default start view) |
 | **`V`** | Toggle Compare view between selected 3dGS files (2 vis in tree) |
-| **`Shift +V`** | Toggle Split view (each contains selected 3dGS files) |
+| **`Shift +V`** | Toggle Split view (each contains training of same 3dGS file) |
 | **`G`** | Toggle Compare view between selected 3dGS files (2 vis in tree)=V |
 | | |
 | **EDITING - SELECTION** |  |
