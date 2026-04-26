@@ -36,7 +36,7 @@
 | **`M`** | Mask |
 | **`C`** | Pick |
 | **`R`** | Reset |
-| **`G`** | Split View: Image(L) & Sparse Points (R) |
+| **`G`** | GT Compare: Split View with Image(L) & Sparse Points (R) OR 3dGS (R) - during Training |
 | **`Esc`** | Close(1) |
 | | |
 | **VIEWER: View Control** |  | 
