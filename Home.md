@@ -82,4 +82,4 @@
 
 (2) Recommended Add (as per SuperSplat)
 
-(3) Focal length of camera >= ~50mm
+(3) Focal length of camera = ~50mm
