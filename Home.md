@@ -47,7 +47,7 @@
 | | **`Shift + V`** | Toggle Split view (each contains training of same 3dGS file) |
 | | **`G`** | Toggle Compare view between selected 3dGS files (2 vis in tree)=V |
 | | | |
-|**EDITING:  ** | SELECTION |  |
+|**EDITING:** | SELECTION |  |
 | | **`Ctrl + 1`** | Selection: Centers |
 | | **`Ctrl + 2`** | Selection: Rectangle |
 | | **`Ctrl + 3`** | Selection: Polygon |
@@ -65,11 +65,11 @@
 | | **`Alt Scroll`** | Adjust Depth Box |
 | | | |
 | **BRUSH**|  |  |
-| | **`B`** | Cycle Brush Mode (1)|
-| | **'?'** | Resize Brush  |
-| | **'?'** | Resize Brush  |
-| | **`Shift + LMB Drag`** | if SAT then increases (?) |
-| | **`Ctrl + LMB Drag`** | if SAT then increases (?)|
+| | **`B`** | Cycle Brush Mode SAT/SEL|
+| | **'Shift + mouse wheel'** | Resize Brush +/-  |
+| | **'Ctrl + mouse wheel'** | Resize Brush +/- |
+| | **`Shift + LMB Drag`** | if SAT then increases saturation of the splats |
+| | **`Ctrl + LMB Drag`** | if SAT then increases saturation of the splats |
 | | **`Shift + LMB Drag`** | if SEL then selects ADD and you see it |
 | | **`Ctrl + LMB Drag`** | if SEL then selects ADD and you don't see it until key release(?)|
 | | | |
